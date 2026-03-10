@@ -15,7 +15,7 @@ function increment() {
 
 function save() {
   let saves.push(count + " - ")
-  saveEl.innerText = saves
+  saveEl.innerText = saves.join(" ")
   count = 0
   countEl.innerText = count
 }
