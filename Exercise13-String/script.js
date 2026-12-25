@@ -1,5 +1,5 @@
 let username = "Emi"
-let message = "You have tree new notifications"
+let message = "You have three new notifications"
 let messageToUser = message + ", " + username + "!"
 
 console.log(messageToUser)
